@@ -20,5 +20,6 @@ using a single-qubit quantum circuit.
 The quantum-generated key shows higher unpredictability
 compared to classical pseudo-random keys, making it suitable
 for secure cryptographic applications.
+Note: This project was completed as part of a learning assignment provided by QPiAI.
 
 
